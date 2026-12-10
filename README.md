@@ -224,6 +224,20 @@ const ramin = {
       <a href="https://ramincsy.github.io/taradod-nexus-showcase/">View catalog →</a>
     </td>
     <td align="center" valign="top" width="50%">
+      <a href="https://ramincsy.github.io/ramioo-showcase/case-studies/24plat/">
+        <img src="https://ramincsy.github.io/ramioo-showcase/case-studies/24plat/24plat-home.jpg" alt="24plat venue booking platform, original guest home screen" width="420" />
+      </a>
+      <br/><br/>
+      <b><a href="https://ramincsy.github.io/ramioo-showcase/case-studies/24plat/">24plat Platform</a></b><br/>
+      <span>Workspace bookings, event inquiries, reception and café orders</span><br/>
+      <sub>Next.js · NestJS · TypeScript · PostgreSQL</sub>
+      <br/><br/>
+      <a href="https://ramincsy.github.io/ramioo-showcase/case-studies/24plat/">View catalog →</a> ·
+      <a href="https://ramincsy.github.io/ramioo-showcase/case-studies/24plat/24plat-Catalog-EN.pdf">English PDF</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" colspan="2">
       <b><a href="https://ramincsy.github.io/ramioo-showcase/">ramioo Showcase Hub</a></b><br/>
       <span>Type: Product windows hub</span><br/>
       <sub>Category: Portfolio</sub>
